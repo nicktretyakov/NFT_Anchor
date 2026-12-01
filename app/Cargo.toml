@@ -1,0 +1,16 @@
+[package]
+name = "nft-cli"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anchor-client = "0.30.1"
+anchor-spl = { version = "0.30.1", features = ["associated_token", "token"] }
+mpl-token-metadata = "4.1.2"
+solana-sdk = "1.18.17"
+anyhow = "1.0"
+dialoguer = "0.11.0"
+shellexpand = "3.1.0"
+
+nft_minter = { path = "../programs/nft_minter", features = ["no-entrypoint"] }
+nft_marketplace = { path = "../programs/nft_marketplace", features = ["no-entrypoint"] }

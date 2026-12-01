@@ -1,0 +1,9 @@
+   Compiling nft-cli v0.1.0 (/mnt/samsung/RUST/solana-nft-marketplace/app)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.91s
+warning: the following packages contain code that will be rejected by a future version of Rust: solana-client v1.18.26
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+     Running `target/debug/nft-cli`
+Error: IO error: not a terminal
+
+Caused by:
+    not a terminal
